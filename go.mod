@@ -1,6 +1,6 @@
 module github.com/hanzoai/s3-csi
 
-go 1.26.5
+go 1.27.1
 
 require (
 	github.com/container-storage-interface/spec v1.11.0

@@ -9,7 +9,7 @@
 # those releases fixed. Pin the TAG so it is legible and diffable against go.mod.
 ARG S3_REF=v1.0.14
 
-FROM golang:1.26-alpine AS builder
+FROM golang:1.27-alpine AS builder
 ENV GOTOOLCHAIN=auto
 
 RUN apk add git g++
