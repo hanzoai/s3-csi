@@ -17,7 +17,7 @@ import (
 )
 
 var (
-	endpoint   = flag.String("endpoint", "unix:///tmp/s3-mount.sock", "endpoint the mount service listens on")
+	endpoint = flag.String("endpoint", "unix:///tmp/s3-mount.sock", "endpoint the mount service listens on")
 	s3Binary = flag.String("s3Binary", mountmanager.DefaultS3Binary, "path to the s3 binary")
 )
 

@@ -166,7 +166,7 @@ func TestUnescapeMountField(t *testing.T) {
 	}{
 		{"/", "/"},
 		{"/store", "/store"},
-		{"/my\\040store", "/my store"},        // space
+		{"/my\\040store", "/my store"},         // space
 		{"/a\\011b", "/a\tb"},                  // tab
 		{"/a\\012b", "/a\nb"},                  // newline
 		{"/a\\134b", "/a\\b"},                  // backslash

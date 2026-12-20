@@ -40,8 +40,8 @@ func NewManager(cfg Config) *Manager {
 	}
 	return &Manager{
 		s3Binary: binary,
-		mounts:     make(map[string]*mountEntry),
-		locks:      newKeyMutex(),
+		mounts:   make(map[string]*mountEntry),
+		locks:    newKeyMutex(),
 	}
 }
 
